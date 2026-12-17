@@ -19,14 +19,12 @@ you only for a decision. You set the vision. Agents run the process.
 ## Star Fabric and get 100 credits
 
 1. Press **Star** at the top of this page.
-2. On a computer set up with PassionCode, run:
+2. On a computer set up with PassionCode, take the star step that setup offers at its end: give it your GitHub
+   username, or ask your coding agent to run it with your username.
 
-   ```sh
-   passioncode star <your-github-username>
-   ```
-
-The launcher checks your star on GitHub and claims 100 credits for Fabric's models (one credit is one US cent of model
-use). One claim per computer.
+PassionCode checks your star on GitHub and claims 100 credits for Fabric's models for you (one credit is one US cent of
+model use). The credits are kept for you and reach your PassionCode balance when PassionCode credits star claims. One
+claim per person on a computer, and one per GitHub account.
 
 ## Why a CEO agent
 
