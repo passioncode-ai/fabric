@@ -12,7 +12,7 @@
   <a href="#star-fabric-and-get-100-credits">Star Fabric, get 100 credits</a>
 </p>
 
-> **This project is now Fabric.** Development continues in the Noosmos organization: https://github.com/Noosmos. The passioncode-ai organization is frozen and no longer updated.
+> **This project is now Fabric.** Development continues in the Noosmos organization: https://github.com/Noosmos/get-fabric. This repository is archived and no longer updated.
 
 Fabric is the tool your agents run on. Fabric's CEO agent leads them as one team on one board: it hands each piece of
 work to the agent that owns it, follows the coding sessions that do it, keeps every release with its basis and wakes
